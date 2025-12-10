@@ -1,0 +1,7 @@
+cd /path/to/your/images_folder
+git init
+git remote add origin https://github.com/<username>/<repo>.git
+git add .
+git commit -m "Add product images"
+git branch -M main
+git push -u origin main
